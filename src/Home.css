@@ -1,0 +1,40 @@
+.input{
+    outline: none;
+    border: 1px solid oklch(62.7% 0.265 303.9);
+    border-radius: 15px;
+    padding: 5px;
+    padding-left: 8px;
+    width: 60%;
+}
+
+.Title-btn{
+    /* border: 1px solid red; */
+    margin-top: 10px;
+    width: 500px;
+
+    display: flex;
+    justify-content: space-between;
+}
+.Title-btn button{
+    outline: none;
+    border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.Title-btn button:hover {
+  border-color: #646cff;
+}
+
+.textAria{
+    width: 500px;
+    outline: none;
+    border: 2px solid #fffff0;
+    background-color: #d8d1b9;
+    border-radius: 15px;
+    padding: 10px;
+    height: 100%;
+    
+}
+

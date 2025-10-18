@@ -1,0 +1,11 @@
+button{
+    outline: none;
+    color: black;
+    border: 1px solid rgb(143, 184, 178);
+    background-color: aliceblue;
+    
+}
+
+.textColor{
+    color: black;
+}
